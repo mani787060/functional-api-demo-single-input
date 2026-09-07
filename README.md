@@ -23,7 +23,7 @@ The main objectives of this project are:
 
 ---
 
-## 🧠 What Is the Keras Functional API?
+## What Is the Keras Functional API?
 
 The **Keras Functional API** is a flexible way to build neural networks by defining a computational graph.
 
@@ -48,7 +48,7 @@ A model is then created by connecting the input and output tensors.
 
 ---
 
-## 🔹 Single-Input Model
+## Single-Input Model
 
 This project focuses on a **single-input neural network**, where the model receives one input tensor.
 
@@ -71,7 +71,7 @@ This provides a simple way to understand the core idea of computational graphs b
 
 ---
 
-## ⚙️ Project Workflow
+## Project Workflow
 
 The notebook follows the general Functional API workflow:
 
@@ -88,7 +88,7 @@ The notebook follows the general Functional API workflow:
 
 ---
 
-## 🆚 Sequential API vs Functional API
+## Sequential API vs Functional API
 
 | Feature                           | Sequential API | Functional API |
 | --------------------------------- | -------------- | -------------- |
@@ -104,7 +104,7 @@ The Functional API is particularly useful when the network architecture is more 
 
 ---
 
-## 💡 Why Learn the Functional API?
+## Why Learn the Functional API?
 
 The Functional API becomes important when working with modern deep learning architectures.
 
@@ -122,7 +122,7 @@ Therefore, understanding the Functional API provides a strong foundation for bui
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python**
 * **TensorFlow**
@@ -132,7 +132,7 @@ Therefore, understanding the Functional API provides a strong foundation for bui
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 functional-api-demo-for-single-input/
@@ -143,7 +143,7 @@ functional-api-demo-for-single-input/
 
 ---
 
-## 📚 Key Learning Outcomes
+## Key Learning Outcomes
 
 Through this project, I learned:
 
@@ -157,7 +157,7 @@ Through this project, I learned:
 
 ---
 
-## 🚀 Possible Future Improvements
+## Possible Future Improvements
 
 This experiment can be extended by:
 
@@ -171,7 +171,7 @@ This experiment can be extended by:
 
 ---
 
-## 📌 Project Purpose
+## Project Purpose
 
 This notebook is part of my **Deep Learning learning journey**, focusing on understanding how neural networks can be designed using Keras.
 
@@ -179,6 +179,6 @@ The goal is not only to use pre-built models but also to understand how differen
 
 ---
 
-## ⭐ Final Takeaway
+## Final Takeaway
 
 The **Keras Functional API** provides a flexible way to construct neural networks by explicitly connecting inputs, layers, and outputs. Even though this project uses a simple single-input architecture, it establishes the foundation needed to understand more advanced and complex deep learning models.
